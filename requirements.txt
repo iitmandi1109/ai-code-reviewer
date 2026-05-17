@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+pydantic-settings
+PyGithub
+requests
+openai
+langchain
+langchain-openai
+langgraph
+chromadb
+sentence-transformers
+gitpython
